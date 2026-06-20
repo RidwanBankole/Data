@@ -1,0 +1,26 @@
+StoreID,StoreName,City,Region,StoreType,OpenDate,SqMeters,StoreManager,MonthlyRent
+STR001,Kano Branch,Kano,North,Mini,2017-01-21,500,Lisa Rogers,150000
+STR002,Kaduna Branch,Kaduna,North,Mini,2020-09-06,50,Alyssa Griffin,350000
+STR003,Abuja Branch,Abuja,North,Kiosk,2015-03-27,120,Kristi Thompson,280000
+STR004,Sokoto Branch,Sokoto,North,Mini,2016-05-16,50,Laura Herman,200000
+STR005,Zaria Branch,Zaria,North,Standard,2018-09-11,120,Brandon Espinoza,280000
+STR006,Lagos Branch,Lagos,South,Mini,2018-12-11,50,James Bennett,500000
+STR007,Port Harcourt Branch,Port Harcourt,South,Kiosk,2018-02-06,120,Thomas Gilmore,150000
+STR008,Warri Branch,Warri,South,Standard,2016-01-18,80,Amber Webb,200000
+STR009,Benin City Branch,Benin City,South,Kiosk,2017-02-03,350,Kelly Vincent,350000
+STR010,Calabar Branch,Calabar,South,Flagship,2020-08-11,350,John Wallace,200000
+STR011,Enugu Branch,Enugu,East,Mini,2019-07-31,200,Victoria Munoz,150000
+STR012,Onitsha Branch,Onitsha,East,Flagship,2016-05-19,200,Jonathan Perez,150000
+STR013,Aba Branch,Aba,East,Standard,2015-08-29,200,Tiffany Reeves,200000
+STR014,Umuahia Branch,Umuahia,East,Flagship,2020-03-05,350,John Chaney,280000
+STR015,Awka Branch,Awka,East,Mini,2019-12-28,80,Crystal Vasquez,200000
+STR016,Ibadan Branch,Ibadan,West,Kiosk,2018-01-23,50,Betty Johnson,200000
+STR017,Abeokuta Branch,Abeokuta,West,Flagship,2016-09-23,500,Douglas Graham,280000
+STR018,Oshogbo Branch,Oshogbo,West,Flagship,2020-08-12,350,Alexander Kaufman,500000
+STR019,Ile-Ife Branch,Ile-Ife,West,Standard,2016-03-03,50,Emily King,500000
+STR020,Akure Branch,Akure,West,Mini,2018-12-08,500,Nicole Kaiser,150000
+STR021,Makurdi Branch,Makurdi,Central,Standard,2017-03-28,120,Norma Deleon,750000
+STR022,Lokoja Branch,Lokoja,Central,Flagship,2018-11-22,350,Eric Yates,350000
+STR023,Lafia Branch,Lafia,Central,Flagship,2015-07-20,350,Julie Gamble,350000
+STR024,Minna Branch,Minna,Central,Kiosk,2016-05-07,350,Nichole Thompson,350000
+STR025,Keffi Branch,Keffi,Central,Standard,2020-10-26,120,Karen Wallace,280000

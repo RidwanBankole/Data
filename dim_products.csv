@@ -1,0 +1,43 @@
+ProductID,ProductName,Category,UnitPrice,UnitCost,GrossMargin%,InStock,Supplier
+PROD001,Samsung Galaxy A54,Electronics,65000,39000,40.0,Yes,"Walsh, Fernandez and Russell"
+PROD002,iPhone 13 Pro,Electronics,450000,260000,42.22,Yes,Green PLC
+PROD003,HP Laptop 15,Electronics,285000,175000,38.6,Yes,"Anderson, Martinez and Parker"
+PROD004,JBL Bluetooth Speaker,Electronics,38000,22000,42.11,Yes,Palmer-Morse
+PROD005,Canon DSLR Camera,Electronics,220000,140000,36.36,Yes,Dunn-Combs
+PROD006,USB-C Hub 7-in-1,Electronics,12000,6500,45.83,No,Stuart LLC
+PROD007,Xiaomi Smart Watch,Electronics,55000,32000,41.82,Yes,"Davis, Rodriguez and Colon"
+PROD008,Ring LED Desk Lamp,Electronics,15000,8000,46.67,No,"Walker, Luna and Nelson"
+PROD009,Men's Corporate Suit,,55000,28000,49.09,Yes,Hughes Ltd
+PROD010,Ladies Ankara Dress,Fashion,18000,9500,47.22,No,"Jones, Mendez and Wagner"
+PROD011,Nike Air Max Sneakers,Fashion,85000,52000,38.82,Yes,Gregory-Smith
+PROD012,Leather Handbag,Fashion,42000,22000,47.62,No,"Hayes, Alvarez and Nichols"
+PROD013,Polo T-Shirt 3-Pack,Fashion,15000,7000,53.33,No,Tate Inc
+PROD014,Wristwatch Gold,Fashion,75000,45000,40.0,Yes,Ferguson-Mccoy
+PROD015,Sunglasses UV400,Fashion,12000,6000,50.0,Yes,"Walker, Smith and Mccarthy"
+PROD016,Children's School Bag,Fashion,11000,5500,50.0,Yes,Chavez-Webster
+PROD017,Nexus Standing Blender,Home & Kitchen,35000,19000,45.71,Yes,Sharp PLC
+PROD018,Non-Stick Cookware Set,,28000,14000,50.0,No,"Garcia, Mora and Preston"
+PROD019,Chest Freezer 200L,Home & Kitchen,145000,88000,39.31,No,Snyder LLC
+PROD020,"Mouka Foam Mattress 6""",Home & Kitchen,85000,52000,38.82,Yes,"Mueller, Taylor and Jones"
+PROD021,Solar LED Lantern,Home & Kitchen,9500,5000,47.37,Yes,Lynch PLC
+PROD022,Electric Kettle 1.8L,Home & Kitchen,14000,7500,46.43,No,Brandt LLC
+PROD023,Air Fryer 4L,Home & Kitchen,42000,24000,42.86,Yes,Avila-Cervantes
+PROD024,Curtain Set (5 panels),Home & Kitchen,22000,11000,50.0,Yes,Cooper PLC
+PROD025,A4 Paper Ream (500 sheets),Office Supplies,3500,1800,48.57,Yes,Williams-Bridges
+PROD026,Whiteboard Marker Set,Office Supplies,2200,900,59.09,No,"Adams, Brandt and Hayes"
+PROD027,Office Chair Ergonomic,,75000,45000,40.0,Yes,Mclaughlin Inc
+PROD028,Printer Ink Cartridge HP,Office Supplies,8500,4200,50.59,Yes,"Graham, Carney and Thompson"
+PROD029,Stapler Heavy Duty,Office Supplies,4500,2000,55.56,Yes,Alvarez-Harris
+PROD030,File Cabinet 4-Drawer,Office Supplies,55000,32000,41.82,Yes,Mccormick-Johnson
+PROD031,Wireless Mouse & Keyboard,Office Supplies,18000,9500,47.22,Yes,"Armstrong, Lopez and Cooper"
+PROD032,"Projector Screen 100""",Office Supplies,65000,38000,41.54,Yes,"Cardenas, Martin and Daniels"
+PROD033,Indomie Noodles (40pcs),Food & Beverages,6500,4200,35.38,Yes,Brown-Davis
+PROD034,Milo 900g,Food & Beverages,4800,3100,35.42,Yes,"Zimmerman, Perez and Baker"
+PROD035,Olive Oil 1L,Food & Beverages,9200,6000,34.78,No,Howard-Sloan
+PROD036,Organic Honey 500ml,,7500,4800,36.0,Yes,Burton-Pham
+PROD037,Lipton Yellow Label Tea,Food & Beverages,3200,2000,37.5,No,Jones-Oconnell
+PROD038,Nestle Cornflakes 500g,Food & Beverages,4100,2600,36.59,Yes,"Campbell, Castro and Levine"
+PROD039,Nutella 750g,Food & Beverages,8800,5500,37.5,Yes,Moore-Graham
+PROD040,Bigi Drink 60cl (24pcs),Food & Beverages,5400,3300,38.89,Yes,Mccarty-Jones
+PROD065,Samsung Galaxy A54 (New),Electronics,65000,39000,40.0,Yes,TechVend Ltd
+PROD066,iphone 13 pro,Electronics,450000,260000,42.2,No,GlobalTech

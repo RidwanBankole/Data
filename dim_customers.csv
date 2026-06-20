@@ -1,0 +1,301 @@
+CustomerID,CustomerName,Gender,Age,Phone,Email,City,Region,CustomerTier,DateJoined
+CUST0001,Lisa Oneal,male,33,07573341057,stevensimon@example.net,Kano,North,Silver,2020-11-06
+CUST0002,John Hudson MD,M,20,07072571945,bakerlinda@example.net,Makurdi,Central,Bronze,2022-03-03
+CUST0003,Allison Underwood,Male,53,07508038374,pamela66@example.com,Keffi,Central,Bronze,2020-03-30
+CUST0004,Michael Brewer,Male,28,08788090293,cartermatthew@example.org,Lafia,Central,Bronze,2023-09-08
+CUST0005,Cynthia Peters,FEMALE,24,07237374122,mosleymonica@example.net,Port Harcourt,South,Bronze,2023-03-13
+CUST0006,Emily Carter,male,20,08868707870,zcastro@example.net,Awka,East,Silver,2020-08-30
+CUST0007,James Long,male,58,08587067228,chanwilliam@example.org,Ibadan,West,Silver,2021-07-06
+CUST0008,Robert Miller,Female,36,07204905582,mark72@example.com,Kano,North,Gold,2020-06-15
+CUST0009,Charles Hicks,F,58,07933728882,zacharysingh@example.net,Oshogbo,West,Bronze,2023-06-01
+CUST0010,Heather Schmitt,Female,56,08623871230,sylvia96@example.org,Warri,South,Silver,2021-10-24
+CUST0011,April Morales,F,42,07694684531,hbarrett@example.com,Port Harcourt,South,Silver,2023-01-02
+CUST0012,Jason Foster,Male,38,,martinjoseph@example.com,Kaduna,North,Bronze,2021-08-09
+CUST0013,Frank Schmidt,Female,59,08277637601,andrew84@example.org,Lafia,Central,Gold,2023-01-25
+CUST0014,Brenda Peters,male,26,07635408072,dawsonkevin@example.com,Abeokuta,West,Silver,2023-11-24
+CUST0015,MIRANDA FRY,M,41,07563320821,qjohnston@example.org,Akure,West,Silver,2020-04-22
+CUST0016,Melody Miller,Female,27,08603684052,josephcabrera@example.net,Kano,North,Silver,2020-11-29
+CUST0017,Alexis Jacobs MD,Female,42,07978852574,sevans@example.net,Akure,West,Silver,2021-04-24
+CUST0018,Nicole Bailey,Female,61,08375476583,millerjerryexample.org,Makurdi,Central,Silver,2022-06-03
+CUST0019,David Santana,male,45,07408612220,tammygarcia@example.org,Enugu,East,Bronze,2023-07-23
+CUST0020,  Joseph Jackson,Male,50,07276007072,kelly23@example.com,Awka,East,Gold,2020-03-06
+CUST0021,Matthew James,Female,27,07953710343,heatherbrown@example.com,Keffi,Central,Silver,2023-01-25
+CUST0022,Angela Cook,FEMALE,49,07042876828,mstevenson@example.org,Makurdi,Central,Gold,2023-05-20
+CUST0023,Christine Brown,Male,33,08452321324,garcialisa@example.org,Onitsha,East,Bronze,2020-11-29
+CUST0024,Natasha Moore,Male,26,,edward64@example.org,Ibadan,West,Gold,2021-09-26
+CUST0025,Michael Lopez,M,31,08384374754,opotter@example.org,Warri,South,Silver,2022-07-02
+CUST0026,Michael Tran,F,51,08153030113,gthompson@example.org,Oshogbo,West,Bronze,2020-08-22
+CUST0027,Jacqueline Williams,Male,55,08414860684,tinagray@example.org,Abuja,North,Silver,2021-03-30
+CUST0028,Stephanie Mueller,Male,32,07171527021,alicia64@example.net,Kano,North,Gold,2023-02-14
+CUST0029,Tracy Patterson,Female,35,08719143903,jrodriguez@example.com,Zaria,North,Bronze,2020-08-16
+CUST0030,NICOLE MORENO,F,33,09008935169,rachel57@example.org,Calabar,South,Gold,2020-02-20
+CUST0031,Joseph Galvan,Female,60,08106944126,charlesmartin@example.net,Lagos,South,Bronze,2022-07-09
+CUST0032,Jacob Smith,Female,21,08036692553,victoria55@example.org,Ibadan,West,Gold,2022-08-01
+CUST0033,Beth Guerra,Female,30,08378526486,yhunter@example.org,Kaduna,North,Bronze,2020-11-27
+CUST0034,Gary Webb,F,33,07198434500,chelseacruz@example.org,Warri,South,Gold,2022-02-14
+CUST0035,James Greene,Male,59,08381247595,donnarivera@example.net,Makurdi,Central,Platinum,2021-03-30
+CUST0036,Jennifer Waters,M,49,,travis84example.org,Port Harcourt,South,Gold,2021-02-16
+CUST0037,Mike Scott,M,18,07995449368,mary09@example.net,Kaduna,North,Gold,2022-12-18
+CUST0038,Devin Guerrero,M,62,08879164991,tylerross@example.com,Oshogbo,West,Bronze,2021-01-25
+CUST0039,Allison Allen,Male,55,08882022698,thomascantrell@example.org,Onitsha,East,Silver,2023-04-10
+CUST0040,  Cassandra Castro,F,50,08353641282,morrispamela@example.com,Kano,North,Bronze,2020-11-12
+CUST0041,Anna Rodriguez,Male,22,08522140194,kayla98@example.net,Makurdi,Central,Silver,2020-01-21
+CUST0042,Mark Thomas,Female,54,07631666754,michaelmercer@example.org,Benin City,South,Silver,2023-03-28
+CUST0043,Leon Copeland,FEMALE,34,07526271130,briancarlson@example.net,Akure,West,Bronze,2022-05-04
+CUST0044,Logan Smith,male,47,07802217071,kwilliams@example.org,Abeokuta,West,Bronze,2021-02-12
+CUST0045,SHARI MARTINEZ,Female,22,08374576135,xpeterson@example.net,Keffi,Central,Silver,2022-08-11
+CUST0046,Nathan Molina,Female,33,07945781295,justin21@example.com,Warri,South,Bronze,2020-04-03
+CUST0047,Patricia Stephens,Male,60,09096022741,iharris@example.com,Lafia,Central,Gold,2022-04-18
+CUST0048,Isabella Munoz,male,25,,goodmanbradley@example.org,Kaduna,North,Bronze,2023-07-16
+CUST0049,Ralph Allen,FEMALE,31,08755428914,flynnrebecca@example.com,Lokoja,Central,Silver,2020-06-09
+CUST0050,Jesse Stephens,Female,58,08085641923,brendasmith@example.org,Enugu,East,Bronze,2023-01-19
+CUST0051,Crystal Austin,male,28,08898412769,kstevens@example.net,Onitsha,East,Silver,2022-12-16
+CUST0052,Gabriel Stevenson,Male,25,07193500715,emily89@example.net,Akure,West,Silver,2021-02-21
+CUST0053,Emily Edwards,Male,45,07321701771,danielle90@example.com,Awka,East,Bronze,2020-04-28
+CUST0054,Amanda Brown,Female,61,07632724590,cphillipsexample.com,Abuja,North,Bronze,2021-05-20
+CUST0055,Alexander Edwards,Male,33,07413970445,hmaldonado@example.org,Minna,Central,Gold,2022-01-14
+CUST0056,Lisa Herrera,FEMALE,44,09055163555,mary31@example.com,Kaduna,North,Bronze,2021-12-24
+CUST0057,Marissa Bennett,Male,48,07564348276,xrobertson@example.net,Sokoto,North,Gold,2023-07-24
+CUST0058,Monica Singh,male,32,07571397023,heather95@example.com,Oshogbo,West,Silver,2020-05-23
+CUST0059,Rachel Fernandez,male,22,08975682940,vcameron@example.org,Oshogbo,West,Bronze,2020-02-13
+CUST0060,  TYLER MARTIN,FEMALE,19,,sonya08@example.com,Minna,Central,Bronze,2022-02-03
+CUST0061,Misty Chambers,Female,56,08116799667,nford@example.net,Enugu,East,Silver,2022-11-01
+CUST0062,Marvin Wright,Female,42,08474188992,tracy68@example.net,Umuahia,East,Bronze,2022-05-08
+CUST0063,Dennis Mcclure,Female,41,08102173965,irichard@example.org,Ibadan,West,Gold,2020-05-15
+CUST0064,Janice Larson,FEMALE,60,07316038571,nwilliams@example.com,Awka,East,Silver,2022-10-11
+CUST0065,Benjamin Turner,M,62,07753135534,douglasgail@example.com,Oshogbo,West,Bronze,2023-05-16
+CUST0066,Brandon Anderson,male,43,08401006810,amandajohnson@example.com,Abeokuta,West,Bronze,2020-07-30
+CUST0067,Jodi Black,FEMALE,47,08138418210,longkelly@example.net,Benin City,South,Silver,2023-07-26
+CUST0068,Roger Hancock,Male,60,07215761145,rebecca69@example.org,Minna,Central,Silver,2023-12-09
+CUST0069,Kayla Gomez,Female,33,08726207974,monica07@example.org,Lafia,Central,Bronze,2020-04-29
+CUST0070,Michelle Austin,Male,20,07628971465,fhenderson@example.org,Port Harcourt,South,Silver,2023-01-01
+CUST0071,Maria Smith,M,58,08474262081,pfernandez@example.net,Sokoto,North,Silver,2022-05-05
+CUST0072,Steven Johnson,M,33,,staceyspencerexample.net,Ile-Ife,West,Gold,2021-05-13
+CUST0073,Brent Porter,Female,29,09059689889,kleincourtney@example.com,Sokoto,North,Bronze,2021-01-04
+CUST0074,Zachary Nelson,Female,47,07348795419,xmartin@example.com,Lokoja,Central,Silver,2020-03-07
+CUST0075,ROBERT GIBSON,FEMALE,46,08569468772,jonessharon@example.net,Keffi,Central,Bronze,2020-12-30
+CUST0076,Nicholas Bates,Male,65,08218550917,johnsonsavannah@example.net,Minna,Central,Bronze,2023-03-16
+CUST0077,Valerie Jones,F,58,07615606980,marilyn73@example.net,Warri,South,Bronze,2022-06-07
+CUST0078,Ronald Logan,male,39,07812351868,donaldwood@example.net,Onitsha,East,Bronze,2021-11-21
+CUST0079,Edward Williams,Male,63,07542077581,amy99@example.net,Benin City,South,Bronze,2020-08-19
+CUST0080,  Steven Becker,F,44,07154470105,matthewmorgan@example.org,Awka,East,Gold,2023-11-04
+CUST0081,Katrina Gonzales,Male,54,07979002392,kathryn17@example.com,Akure,West,Bronze,2021-02-24
+CUST0082,Jennifer Thompson,M,44,08374700025,millstiffany@example.com,Aba,East,Bronze,2021-05-22
+CUST0083,Alex Vaughan,F,19,07996639317,glarson@example.com,Umuahia,East,Silver,2021-03-05
+CUST0084,Christina Snyder,F,26,,michellecooper@example.com,Abeokuta,West,Bronze,2021-01-17
+CUST0085,Wyatt Lynch,Male,23,08648190929,davidreynolds@example.org,Akure,West,Bronze,2022-07-21
+CUST0086,Katrina Stewart,Male,34,07976492066,jordan21@example.org,Abeokuta,West,Bronze,2020-05-27
+CUST0087,Justin Davis,M,35,08928072684,xtucker@example.org,Aba,East,Bronze,2020-03-12
+CUST0088,Jessica Erickson,Male,65,08381873851,patrickallen@example.net,Sokoto,North,Platinum,2022-08-28
+CUST0089,Michael Allen,Female,59,07101520596,nichole21@example.net,Onitsha,East,Gold,2022-10-24
+CUST0090,MS. AMBER WAGNER DDS,Male,33,07328945036,millermatthewexample.net,Lagos,South,Silver,2020-11-27
+CUST0091,Lawrence Miranda,F,62,07657189034,james62@example.com,Lokoja,Central,Bronze,2021-03-06
+CUST0092,Eric Ford,Male,37,07271430812,yshah@example.com,Makurdi,Central,Gold,2021-07-13
+CUST0093,Dr. Jessica Lucero,M,63,07502275009,reginald10@example.net,Minna,Central,Silver,2021-05-02
+CUST0094,Victoria Lynch,male,61,08533030966,brownashley@example.net,Lagos,South,Silver,2022-10-24
+CUST0095,John Miller,FEMALE,52,08097217147,adam16@example.org,Makurdi,Central,Bronze,2023-09-05
+CUST0096,Donald Atkins,M,49,,melindamedina@example.net,Enugu,East,Platinum,2023-12-15
+CUST0097,Virginia Ray,M,29,08879753457,wparrish@example.com,Abeokuta,West,Platinum,2021-09-18
+CUST0098,Frances Torres,F,47,08115502929,mark28@example.net,Awka,East,Bronze,2020-01-22
+CUST0099,Amy Wallace,male,46,07628796514,dianafischer@example.org,Lagos,South,Silver,2020-01-26
+CUST0100,  Troy Hamilton,Male,49,07834050766,ginapeterson@example.com,Oshogbo,West,Bronze,2020-04-06
+CUST0101,Kelli Rollins,FEMALE,35,08525635017,lopezdustin@example.org,Aba,East,Silver,2022-04-19
+CUST0102,Steve Brown,Female,33,08847818732,rebecca22@example.org,Lokoja,Central,Bronze,2021-04-28
+CUST0103,Amanda Fritz,F,46,09021289293,briggsdiana@example.net,Benin City,South,Bronze,2023-12-08
+CUST0104,Eric Farmer,Female,37,08697191135,ilopez@example.org,Benin City,South,Bronze,2022-05-10
+CUST0105,JAMES HOLLAND,M,65,08406549757,joshualewis@example.com,Lafia,Central,Bronze,2021-12-16
+CUST0106,Kristina Guzman,male,34,07593024269,andrew13@example.org,Oshogbo,West,Silver,2022-08-16
+CUST0107,Teresa Elliott,Male,30,07559123504,donaldleach@example.net,Enugu,East,Bronze,2021-02-09
+CUST0108,Aaron Rodriguez,male,24,,prichmondexample.net,Keffi,Central,Bronze,2023-02-23
+CUST0109,Sandra Baker,Male,63,08363123709,gregory09@example.org,Warri,South,Bronze,2021-08-12
+CUST0110,Wendy Nguyen,male,62,07329235577,gerald12@example.org,Zaria,North,Bronze,2021-11-27
+CUST0111,Paul Zimmerman,male,48,08228389840,toddjennifer@example.org,Zaria,North,Bronze,2022-01-28
+CUST0112,Travis Rivera,F,25,07167722755,jennifer96@example.org,Abuja,North,Bronze,2020-02-05
+CUST0113,Wendy Blanchard,Male,27,09076097514,kylebrown@example.org,Makurdi,Central,Bronze,2023-01-25
+CUST0114,Danielle Fernandez,M,56,08524786401,christinabecker@example.org,Lagos,South,Silver,2020-09-29
+CUST0115,Robert Nguyen,F,37,08508194570,uhatfield@example.net,Ile-Ife,West,Bronze,2021-08-30
+CUST0116,Tyler Wood,Female,31,08604540415,ashleyhernandez@example.com,Makurdi,Central,Bronze,2021-11-13
+CUST0117,Renee Ramsey,Female,29,08412259379,michael18@example.org,Kaduna,North,Bronze,2021-02-13
+CUST0118,Anthony Bentley,F,36,07084883526,samantha87@example.net,Ile-Ife,West,Bronze,2022-10-03
+CUST0119,Melanie Hernandez,Female,61,07595438490,crosskyle@example.org,Umuahia,East,Silver,2021-03-29
+CUST0120,  JENNIFER AVILA,M,25,,shellyrobinson@example.org,Lokoja,Central,Silver,2020-01-31
+CUST0121,Eric Love DVM,Female,21,07426160869,rcochran@example.net,Onitsha,East,Silver,2020-04-09
+CUST0122,Ryan Farrell,F,25,08196101803,albert01@example.com,Lafia,Central,Silver,2022-03-03
+CUST0123,Jaclyn Cole,F,46,07201668752,hdouglas@example.com,Awka,East,Gold,2022-08-11
+CUST0124,Joseph Harris,male,19,07234840714,paul11@example.net,Awka,East,Platinum,2020-12-30
+CUST0125,Todd Solis,Male,61,07681674975,fperez@example.net,Keffi,Central,Silver,2021-08-12
+CUST0126,Heather Robinson,F,35,07468312936,janetwoodexample.net,Benin City,South,Silver,2021-04-21
+CUST0127,Kathryn Williams,F,40,08046591986,johngay@example.org,Ibadan,West,Bronze,2022-11-27
+CUST0128,Walter Wheeler,FEMALE,44,08779312590,mcmillanjessica@example.com,Kaduna,North,Bronze,2020-09-30
+CUST0129,Lori Johnson,Male,47,07226276722,mitchellelizabeth@example.net,Akure,West,Bronze,2020-12-16
+CUST0130,Robert Day,Male,60,08388750676,robingregory@example.com,Sokoto,North,Bronze,2021-04-30
+CUST0131,Colton Frank,FEMALE,57,08939363326,brownlaura@example.org,Calabar,South,Silver,2023-09-06
+CUST0132,Jessica Hudson,male,53,,laurenevans@example.com,Kaduna,North,Bronze,2023-06-28
+CUST0133,Robert Barrett,Male,58,08555014745,amanda85@example.com,Ibadan,West,Silver,2022-03-24
+CUST0134,Cynthia Smith,Male,53,08042563790,marcosalas@example.org,Awka,East,Bronze,2023-04-05
+CUST0135,MICHAEL DALTON,Female,59,07399361353,samantha96@example.net,Sokoto,North,Gold,2023-09-08
+CUST0136,Joe Roberts,male,44,08238922533,lawsonjames@example.com,Awka,East,Bronze,2020-03-08
+CUST0137,Gina Moses,M,30,08539526867,rachelford@example.net,Lokoja,Central,Silver,2021-10-19
+CUST0138,Darin Evans,male,44,07879518424,ericwashington@example.net,Lagos,South,Bronze,2021-05-18
+CUST0139,Michael Nelson,male,55,08489214801,matthewsnicholas@example.org,Abuja,North,Gold,2023-07-04
+CUST0140,  Lisa Pratt,F,40,07857328534,wolfbryan@example.org,Akure,West,Bronze,2020-06-23
+CUST0141,Melissa Bennett,Female,54,07984918527,franklinraven@example.com,Onitsha,East,Gold,2022-08-10
+CUST0142,David Logan,FEMALE,65,08217395997,christina47@example.com,Ibadan,West,Bronze,2023-02-01
+CUST0143,Gabriella English,Male,26,08286569946,adam55@example.com,Benin City,South,Gold,2020-05-26
+CUST0144,Mrs. Lisa Campbell DDS,F,18,,jasmine41example.com,Ibadan,West,Bronze,2022-08-28
+CUST0145,Kyle Brewer,F,34,07867668663,smithtodd@example.com,Lagos,South,Silver,2023-04-04
+CUST0146,Emma Wood,M,38,08609186400,vknapp@example.net,Awka,East,Gold,2020-01-08
+CUST0147,Melissa Thomas,Female,33,08615821419,clifford36@example.com,Zaria,North,Platinum,2023-01-16
+CUST0148,Tyrone Robinson MD,Female,58,08802686231,tinaluna@example.org,Sokoto,North,Bronze,2022-11-22
+CUST0149,Donald Turner,Male,38,09031941524,wcooper@example.com,Enugu,East,Bronze,2022-12-12
+CUST0150,AMY KEITH,Male,33,08357913081,david00@example.net,Umuahia,East,Silver,2021-09-03
+CUST0151,Jason Mckinney,Male,23,08567418028,oneilldaniel@example.org,Port Harcourt,South,Silver,2023-06-23
+CUST0152,Thomas Le,Male,32,08185261032,harperdawn@example.org,Benin City,South,Bronze,2022-10-07
+CUST0153,Jessica Franklin,male,61,08393650391,michelle83@example.com,Sokoto,North,Bronze,2023-05-28
+CUST0154,April Ortiz,male,58,08085195951,rachaelbullock@example.com,Awka,East,Bronze,2023-05-22
+CUST0155,Dakota Gonzalez,M,48,07274979651,coxstacy@example.org,Onitsha,East,Bronze,2022-10-07
+CUST0156,Gail White,male,62,,jeffrey97@example.org,Awka,East,Platinum,2023-02-10
+CUST0157,Jaclyn Rogers,Male,54,08751822825,avilachris@example.org,Oshogbo,West,Gold,2020-09-04
+CUST0158,Maria Hurst,Female,56,09056910964,johnsonshelby@example.org,Oshogbo,West,Bronze,2023-01-26
+CUST0159,James Allen,male,61,08933294774,maynicholas@example.org,Calabar,South,Silver,2020-10-25
+CUST0160,  Diana Griffith,F,20,08487121355,monicawilliams@example.com,Abuja,North,Silver,2022-03-28
+CUST0161,Susan Everett,FEMALE,65,08063946751,cmorris@example.net,Abuja,North,Bronze,2022-06-01
+CUST0162,Dana Morgan,male,28,07659084065,lholtexample.com,Lafia,Central,Platinum,2023-12-03
+CUST0163,Robert Johnson,Female,47,07193361510,rebeccathompson@example.com,Aba,East,Silver,2022-04-02
+CUST0164,Thomas Johnson,FEMALE,23,09027619862,jamestravis@example.org,Benin City,South,Bronze,2022-12-22
+CUST0165,RICKEY RODRIGUEZ,F,41,08725398338,brooke37@example.org,Makurdi,Central,Silver,2020-10-19
+CUST0166,Jennifer Coffey,Female,48,07066503032,kellis@example.net,Enugu,East,Gold,2021-02-10
+CUST0167,Stacey Smith,F,62,07777850067,geverett@example.net,Lagos,South,Bronze,2020-02-18
+CUST0168,Edward Phillips,male,49,,justin06@example.net,Kano,North,Bronze,2022-09-18
+CUST0169,Larry Jacobs,M,47,07948031780,pthornton@example.org,Lokoja,Central,Silver,2021-12-21
+CUST0170,Tracy Morgan,Female,49,08577847048,mcbridealexis@example.net,Benin City,South,Gold,2022-12-07
+CUST0171,Karen Miller,FEMALE,31,08138460758,joselewis@example.net,Enugu,East,Platinum,2022-02-05
+CUST0172,Monica Holloway,FEMALE,52,08657017548,austin89@example.org,Enugu,East,Bronze,2021-06-12
+CUST0173,Phillip Walker,Female,47,07234558545,lcarr@example.org,Onitsha,East,Silver,2022-10-19
+CUST0174,Holly Brown,Male,39,07623112652,michael80@example.org,Makurdi,Central,Silver,2021-09-15
+CUST0175,Megan Burton,Female,55,07554909069,schaeferalicia@example.com,Lagos,South,Bronze,2022-05-12
+CUST0176,Jeffrey Clark,Male,35,07373180906,cbullock@example.com,Calabar,South,Silver,2023-05-13
+CUST0177,Jennifer Woodard,Male,26,07037010308,foleytodd@example.org,Lagos,South,Silver,2022-04-30
+CUST0178,Deborah Wallace,FEMALE,19,07445452128,raymond06@example.com,Calabar,South,Bronze,2023-10-03
+CUST0179,Katie Cooper,Female,65,07168990081,bradleyhendricks@example.net,Akure,West,Bronze,2023-01-05
+CUST0180,  AMBER ENGLISH,Female,46,,adanielsexample.org,Awka,East,Gold,2023-11-24
+CUST0181,Jorge Reyes,male,47,08641522621,lewiskathy@example.com,Zaria,North,Bronze,2021-06-24
+CUST0182,Molly Miles,M,61,07279225346,frivera@example.org,Ile-Ife,West,Silver,2021-04-02
+CUST0183,Robert Wallace,Female,38,08553488628,hunterdavid@example.net,Ibadan,West,Bronze,2020-12-31
+CUST0184,Jeremy Lambert,FEMALE,42,08529901266,pollardbrenda@example.org,Awka,East,Bronze,2021-02-28
+CUST0185,Jaime Guerra,M,24,09032919549,imorales@example.net,Keffi,Central,Gold,2023-02-20
+CUST0186,Michael Johnson,M,46,07587942639,stephanie80@example.org,Lokoja,Central,Bronze,2020-01-28
+CUST0187,Tina Smith,M,64,07246243691,jeffreybraun@example.org,Ile-Ife,West,Bronze,2023-01-25
+CUST0188,Ashley Phillips,Male,61,08212126310,zmills@example.com,Aba,East,Bronze,2021-11-25
+CUST0189,John Marshall,M,24,08907251976,crawfordaaron@example.org,Kano,North,Gold,2023-09-11
+CUST0190,Roy Martinez,FEMALE,60,07317892225,qswanson@example.net,Makurdi,Central,Bronze,2022-06-08
+CUST0191,Linda Butler,male,56,07796899644,mcmillanmichelle@example.net,Ibadan,West,Bronze,2021-11-06
+CUST0192,Michael Murphy,Male,60,,smithevelyn@example.org,Lokoja,Central,Gold,2021-06-07
+CUST0193,David Baker,FEMALE,25,08955673599,steven10@example.org,Awka,East,Silver,2023-01-31
+CUST0194,Mr. Phillip Harrington,Male,56,08685487028,riosjustin@example.org,Akure,West,Bronze,2021-03-11
+CUST0195,JUSTIN GIBSON,FEMALE,40,07014043480,lwatson@example.org,Aba,East,Gold,2020-12-25
+CUST0196,Kathy Johnson,Female,27,08891514340,pwatkins@example.net,Minna,Central,Bronze,2021-08-05
+CUST0197,Alexa Patterson,M,44,08166719285,charlescraig@example.org,Lokoja,Central,Bronze,2021-12-10
+CUST0198,Kimberly Robinson,Female,21,07393640899,zrobertsexample.com,Aba,East,Silver,2022-11-16
+CUST0199,Todd Nelson,male,46,08698113787,jason25@example.net,Kano,North,Bronze,2020-05-24
+CUST0200,  Willie Williams,male,31,08939595744,tylerlewis@example.com,Ile-Ife,West,Bronze,2020-09-30
+CUST0201,Paul Rogers,male,61,08739164342,emily02@example.net,Ibadan,West,Silver,2021-07-02
+CUST0202,Christopher Perry,Female,43,08531919088,farmermary@example.com,Enugu,East,Bronze,2022-06-12
+CUST0203,Justin Jones,Male,34,07746504979,dkrueger@example.org,Onitsha,East,Bronze,2022-09-25
+CUST0204,Paula Moreno,Male,26,,nicholasmartinez@example.com,Ile-Ife,West,Silver,2021-11-12
+CUST0205,Elizabeth Perry,FEMALE,22,08011709714,angelabrock@example.org,Keffi,Central,Bronze,2022-06-02
+CUST0206,Terry Parker,FEMALE,54,08097785090,wileyamy@example.org,Ibadan,West,Silver,2022-03-21
+CUST0207,Kimberly Jackson,Female,43,07056448705,flynnjoseph@example.net,Oshogbo,West,Bronze,2022-07-17
+CUST0208,Christina Wilson,FEMALE,23,08112776088,ubrooks@example.com,Minna,Central,Bronze,2022-12-29
+CUST0209,Phillip Spencer,Female,43,07796696087,jamesespinoza@example.com,Minna,Central,Bronze,2022-03-28
+CUST0210,BRYAN MADDEN,Female,51,08304253164,thomas51@example.com,Lagos,South,Gold,2020-02-19
+CUST0211,David Campbell,Male,33,07263456926,wendywhite@example.net,Aba,East,Bronze,2023-03-03
+CUST0212,David Schultz,Male,59,07193972018,donaldward@example.com,Calabar,South,Platinum,2021-10-08
+CUST0213,Johnathan Wood,F,61,08446422534,jeffreyli@example.com,Ile-Ife,West,Gold,2023-07-23
+CUST0214,Jill Brown,F,22,08208419020,virginiacardenas@example.net,Onitsha,East,Silver,2021-05-21
+CUST0215,Timothy Martinez,Male,40,08292244712,anthonymullen@example.com,Awka,East,Bronze,2020-05-31
+CUST0216,Jose Phillips,Male,41,,roger84example.net,Ibadan,West,Silver,2022-07-10
+CUST0217,Jamie George,M,47,08481688246,emilyblack@example.net,Zaria,North,Bronze,2023-05-22
+CUST0218,Scott Rivera,FEMALE,56,08219411547,oclark@example.org,Lokoja,Central,Bronze,2020-06-30
+CUST0219,Michael Riley,Female,39,08822414808,patrickolson@example.net,Sokoto,North,Silver,2022-11-06
+CUST0220,  Jeffrey Mckee Jr.,Female,63,08128372274,jacobrobinson@example.net,Lagos,South,Silver,2022-03-28
+CUST0221,Allen Hanson,FEMALE,41,07727499771,xturner@example.com,Lokoja,Central,Bronze,2021-02-20
+CUST0222,Misty Holmes,Male,58,08656614484,michaelbaker@example.com,Awka,East,Bronze,2020-02-13
+CUST0223,Vanessa Byrd,M,36,07643522845,xking@example.org,Zaria,North,Bronze,2022-01-11
+CUST0224,Robert Rice IV,FEMALE,37,08677575963,ethan67@example.net,Lokoja,Central,Bronze,2020-06-05
+CUST0225,WAYNE FRENCH DDS,M,59,09026510922,jessicagriffith@example.com,Abuja,North,Gold,2021-03-24
+CUST0226,John Wagner,M,50,07921305857,greyes@example.com,Makurdi,Central,Bronze,2020-01-24
+CUST0227,Kendra Griffin,FEMALE,49,07494800761,hcarlson@example.org,Port Harcourt,South,Platinum,2020-02-27
+CUST0228,James Davis,male,24,,cherylwhitaker@example.net,Lagos,South,Bronze,2020-10-14
+CUST0229,Timothy Green,Male,56,07963587931,timothyduncan@example.org,Awka,East,Bronze,2022-12-17
+CUST0230,Jessica Harvey,F,20,08057111929,lwilson@example.org,Lokoja,Central,Silver,2020-03-24
+CUST0231,Brandi Smith,male,65,09008531761,perezalexandra@example.net,Benin City,South,Bronze,2022-06-12
+CUST0232,Caleb Dalton,F,30,07948391997,sydney87@example.net,Warri,South,Bronze,2023-02-27
+CUST0233,Brandon Jones,M,28,09094350371,leejeffrey@example.net,Umuahia,East,Gold,2022-11-21
+CUST0234,Tiffany Washington,Male,59,08237227905,catherine52example.net,Warri,South,Silver,2021-02-21
+CUST0235,Stanley Brewer,Female,36,07213689594,gedwards@example.org,Zaria,North,Bronze,2022-05-21
+CUST0236,David Diaz,M,23,07568568671,pattonpaul@example.com,Lokoja,Central,Gold,2023-09-01
+CUST0237,Mercedes Reese,Male,43,08287274032,briannaschroeder@example.com,Sokoto,North,Bronze,2022-07-10
+CUST0238,Peter Phillips,Female,19,07812662338,emily94@example.com,Abuja,North,Gold,2020-06-17
+CUST0239,Matthew Hess,Male,20,07738926478,kblankenship@example.net,Onitsha,East,Silver,2022-07-25
+CUST0240,  KATRINA SIMMONS,F,57,,robersonteresa@example.net,Benin City,South,Bronze,2021-09-18
+CUST0241,Jesse Hull,M,25,08985833542,steven97@example.net,Port Harcourt,South,Bronze,2022-12-03
+CUST0242,Dustin Parker,Female,44,08638669093,kdalton@example.com,Kano,North,Bronze,2021-03-26
+CUST0243,Beth Young,Male,58,08315059048,kristinabarber@example.net,Akure,West,Silver,2023-02-25
+CUST0244,Laurie Wilson,Male,57,07905035998,john33@example.com,Umuahia,East,Silver,2021-01-09
+CUST0245,Matthew Hogan,FEMALE,22,08349511546,etownsend@example.com,Lagos,South,Silver,2020-05-17
+CUST0246,Samuel Williams,Male,42,08201730386,vpeters@example.net,Keffi,Central,Silver,2021-09-02
+CUST0247,Carlos Young,Male,40,09012133461,washingtonroger@example.com,Aba,East,Bronze,2022-07-21
+CUST0248,Kara Barber,FEMALE,26,07116910597,javier27@example.net,Zaria,North,Silver,2021-04-25
+CUST0249,Brian Diaz,F,58,07463262450,davidaguirre@example.org,Benin City,South,Bronze,2021-07-03
+CUST0250,Debbie Rollins,male,30,07114346548,franklingloria@example.org,Ibadan,West,Gold,2023-05-14
+CUST0251,Shelia Jones,M,52,08215249899,brianmcdonald@example.org,Aba,East,Bronze,2022-08-07
+CUST0252,Lacey Ruiz,FEMALE,21,,wgriffinexample.net,Warri,South,Bronze,2021-03-24
+CUST0253,Pamela James,M,65,08127486822,vmann@example.org,Umuahia,East,Bronze,2020-04-09
+CUST0254,Shannon Brock,F,41,09049712003,christinemcneil@example.net,Benin City,South,Bronze,2023-06-13
+CUST0255,ANDREW ATKINS,Female,45,08544027557,hicksnatalie@example.com,Sokoto,North,Silver,2020-05-29
+CUST0256,Frank Mccarthy,Female,38,08695960015,simonerica@example.net,Enugu,East,Bronze,2023-03-06
+CUST0257,Brianna Michael,Male,62,08136897979,adriangay@example.org,Minna,Central,Bronze,2023-05-06
+CUST0258,David Thornton,M,35,08631962308,ythomas@example.com,Awka,East,Bronze,2020-03-24
+CUST0259,Annette Myers,Male,19,07368351320,jason15@example.com,Oshogbo,West,Bronze,2023-09-28
+CUST0260,  Adam Simmons,FEMALE,41,07981543335,mcbridejill@example.org,Kaduna,North,Silver,2021-01-06
+CUST0261,Timothy Jones,FEMALE,46,08952289923,courtneyhickman@example.net,Oshogbo,West,Silver,2020-08-04
+CUST0262,Evan Garcia,M,38,08665675638,bartlettcharles@example.org,Lafia,Central,Bronze,2023-02-09
+CUST0263,Tyler Ross,Male,49,08327492570,perrymelissa@example.net,Kano,North,Gold,2020-04-17
+CUST0264,Adam Fleming,male,63,,ftorres@example.com,Abuja,North,Platinum,2023-02-21
+CUST0265,Cynthia Harrington,Female,25,07342242387,katie91@example.net,Umuahia,East,Bronze,2021-08-05
+CUST0266,Donald Russell,FEMALE,60,07882089496,pamelathompson@example.net,Ibadan,West,Silver,2023-09-05
+CUST0267,Jessica Carter,Male,63,08813920762,vgarcia@example.com,Aba,East,Silver,2023-06-26
+CUST0268,Daniel Hensley,Female,30,09023329967,mwhite@example.org,Lokoja,Central,Bronze,2023-10-13
+CUST0269,Todd Webb,FEMALE,53,08467189302,kayla00@example.org,Ibadan,West,Bronze,2020-07-31
+CUST0270,RICHARD WEBB,Female,22,07797680015,jessica92example.org,Lokoja,Central,Platinum,2021-01-14
+CUST0271,Richard Lane,M,44,08472237331,chenstephanie@example.org,Akure,West,Bronze,2022-07-09
+CUST0272,William Cannon,F,47,08749679860,wdaniel@example.net,Enugu,East,Bronze,2020-01-06
+CUST0273,Martin Sampson,Male,26,08109436654,hogandanielle@example.net,Keffi,Central,Gold,2022-09-08
+CUST0274,Amy Lloyd,Male,37,07423717354,sscott@example.org,Kano,North,Bronze,2021-02-07
+CUST0275,Richard Roberts,male,23,07644293399,sarajohnson@example.org,Warri,South,Silver,2020-01-31
+CUST0276,Ashley Ferguson DVM,Male,58,,hartmanjoseph@example.org,Lafia,Central,Bronze,2022-05-17
+CUST0277,Kirk Holt,Male,28,08686664316,jeremy96@example.net,Calabar,South,Gold,2023-11-26
+CUST0278,Jessica Thomas,Male,23,07115440189,angela84@example.com,Makurdi,Central,Silver,2021-11-14
+CUST0279,Amanda Burns,Male,49,08605859883,timothy58@example.net,Minna,Central,Silver,2021-04-27
+CUST0280,  Dorothy Pope,Female,61,08035990112,kwalters@example.org,Umuahia,East,Bronze,2022-08-05
+CUST0281,Michael Harrington,F,44,08238792046,robert04@example.net,Kaduna,North,Bronze,2023-05-09
+CUST0282,Brian Sullivan,FEMALE,63,07816794356,richard83@example.com,Lokoja,Central,Platinum,2023-02-16
+CUST0283,Tyler Morse,Female,38,07618826111,bmanning@example.org,Warri,South,Bronze,2022-12-16
+CUST0284,Kathleen Klein,Male,24,07125868949,vincent32@example.net,Abeokuta,West,Gold,2020-12-07
+CUST0285,JO JOHNSON,Female,28,09086493461,erica52@example.com,Minna,Central,Gold,2020-01-16
+CUST0286,Tammy Salazar,Male,49,08318831858,howellanna@example.net,Onitsha,East,Bronze,2020-03-16
+CUST0287,Michael Perez,Male,23,08009479950,johnbryant@example.org,Umuahia,East,Bronze,2021-10-04
+CUST0288,Kevin Hatfield,FEMALE,21,,fmooreexample.net,Port Harcourt,South,Bronze,2021-07-22
+CUST0289,Eric Willis,Male,24,08103247055,scottchelsea@example.net,Oshogbo,West,Gold,2022-10-05
+CUST0290,Hannah Castillo,FEMALE,20,08021858283,josephroberts@example.com,Umuahia,East,Silver,2023-09-02
+CUST0291,Janice Gonzalez,male,22,07989460003,mccannanthony@example.net,Warri,South,Bronze,2022-07-12
+CUST0292,Steven Macias,Female,26,07247608607,courtneywhite@example.org,Lafia,Central,Bronze,2023-10-14
+CUST0293,Christina Ferrell,FEMALE,27,07509541658,williamparker@example.com,Awka,East,Bronze,2022-09-09
+CUST0294,Kimberly Bailey,Male,26,08826587495,ycurtis@example.org,Kano,North,Gold,2022-05-30
+CUST0295,Mrs. Kara Reed,Male,56,08313345135,wgarcia@example.org,Minna,Central,Bronze,2023-07-24
+CUST0296,Elizabeth Wallace,Male,43,08576020319,lorihobbs@example.com,Lafia,Central,Silver,2020-08-26
+CUST0297,Kathleen Sanford,F,63,08446029651,brianjohnson@example.net,Keffi,Central,Bronze,2020-02-12
+CUST0298,Caitlin Li,FEMALE,61,07287988386,bsmall@example.com,Abuja,North,Silver,2023-05-27
+CUST0299,Phillip Reynolds,F,34,08674817541,danielsjohnny@example.net,Zaria,North,Silver,2023-04-11
+CUST0300,  KIMBERLY GARCIA,Male,51,,patrick50@example.com,Minna,Central,Bronze,2020-04-21

@@ -1,0 +1,21 @@
+SalespersonID,SalespersonName,Region,Channel,HireDate,MonthlySalary,TargetQuarterly
+SP001,Adaeze Okonkwo,North,Telesales,2021-09-20,135000,3500000
+SP002,Babatunde Fashola,West,Wholesale,2021-11-26,95000,3000000
+SP003,Chisom Eze,North,Wholesale,2021-03-12,85000,3000000
+SP004,Damilola Ogunbayo,West,Wholesale,2019-09-28,120000,2500000
+SP005,Emeka Nwosu,South,Telesales,2022-01-02,105000,4000000
+SP006,Fatima Abdullahi,East,Walk-in,2021-04-28,85000,4000000
+SP007,Grace Okafor,Central,Walk-in,2021-01-07,95000,2000000
+SP008,Hassan Musa,Central,Walk-in,2018-07-25,95000,2000000
+SP009,Ifeoma Chukwu,North,Distributor,2019-08-08,105000,3500000
+SP010,Jide Adeleke,North,Walk-in,2021-12-18,85000,4000000
+SP011,Kemi Adesanya,South,Distributor,2021-04-20,120000,3500000
+SP012,Lukman Bello,South,Wholesale,2021-03-27,105000,3000000
+SP013,Miriam Yakubu,North,Online,2019-06-13,135000,2500000
+SP014,Nnamdi Obi,Central,Online,2021-06-02,95000,3500000
+SP015,Oluwaseun Peters,South,Online,2019-12-14,120000,3500000
+SP016,Patience Egbe,South,Wholesale,2022-10-05,85000,2000000
+SP017,Qudus Alabi,East,Telesales,2020-08-05,135000,2000000
+SP018,Rita Ogbu,East,Wholesale,2018-06-11,120000,4000000
+SP019,Samuel Udo,Central,Distributor,2020-09-23,95000,4000000
+SP020,Taiwo Olawale,West,Wholesale,2019-07-03,95000,2000000
